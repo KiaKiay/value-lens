@@ -2,7 +2,7 @@
 
 Value Lens 是一个面向绘画观察的 Windows 轻量桌面辅助程序：无边框、置顶，用来观察参考图的明度分层与形状概括。它不导出结果、不自动保存工程、不联网，也不注册任何全局热键。
 
-这是完全由deepseek开发的软件，用于满足个人绘画的需求。
+这是完全由deepseek开发的软件，用于满足个人绘画的需求。手绘笔坏了，所以人工验收的内容之后再做。
 
 ## 支持格式
 
@@ -46,7 +46,7 @@ cargo run --release --locked --offline --no-default-features
 
 `src/io/decode.rs` 中的 `ENABLE_PROPRIETARY_PREVIEW` 是这个 feature 的运行时可读常量，路由（`#[cfg(feature = "proprietary-preview")]`）与 `drop_hint()` 会随它变化。
 
-## 状态模型（Phase 3）
+## 状态模型
 
 - `CompareSlot { slot_id, doc_idx, levels, abstraction, overlay_mode }`：每个槽位独立维护自己的参数；`slot_id` 是稳定身份并写入 `CacheKey::slot_id`。
 - `AppState { compare_mode, slots, focused_slot, active_idx, cache, ... }`：默认单主图（`slots.len() == 1`、`compare_mode == false`）；只有手动调用 `set_compare_mode(true)` 才进入对比模式，`add_compare_slot` 硬上限为 `MAX_COMPARE_SLOTS = 5`，第 6 个返回 `None`。
