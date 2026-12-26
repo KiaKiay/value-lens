@@ -1,0 +1,55 @@
+﻿Value Lens v1.6 resource verification (release)
+file: D:\01project\#value lens\value-lens\target\release\value-lens.exe
+size: 4946944 bytes
+sha256: 5899C2EB30A625B0A4D1A0D7E11A78F5FBBBD834C4DC576A43BD1068D8C22778
+
+FileVersionInfo:
+  FileDescription=Value Lens
+  FileVersion=1.6.0.0
+  ProductName=Value Lens
+  ProductVersion=1.6.0.0
+  CompanyName=Value Lens
+  InternalName=ValueLens
+  OriginalFilename=ValueLens.exe
+
+ExtractIconExW / manifest:
+ExtractIconExW icon count: 1
+ExtractIconExW(index 0) returned: 2 large handle: 0x6e60eff small handle: 0x76708f9
+manifest found: True
+asInvoker: True uiAccess false: True
+requireAdministrator present: False highestAvailable present: False
+PerMonitorV2: True
+PE subsystem version 0x6
+
+PE resource tree:
+== D:\01project\#value lens\value-lens\target\release\value-lens.exe size 4946944 machine 0x8664 sections [('.text', '0x1000', '0x2aa400', '0x400'), ('.rdata', '0x2ac000', '0x1de600', '0x2aa800'), ('.data', '0x48b000', '0x11200', '0x488e00'), ('.pdata', '0x49d000', '0x8c00', '0x49a000'), ('.tls', '0x4a6000', '0x200', '0x4a2c00'), ('.rsrc', '0x4a7000', '0x12a00', '0x4a2e00'), ('.reloc', '0x4ba000', '0x2400', '0x4b5800')]
+resource dir rva 0x4a7000 size 0x1296c
+ROOT: named=0 ids=4
+  3: named=0 ids=9
+    1: named=0 ids=1
+      DATA 1033: size=845 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+    2: named=0 ids=1
+      DATA 1033: size=1129 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+    3: named=0 ids=1
+      DATA 1033: size=1499 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+    4: named=0 ids=1
+      DATA 1033: size=2274 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+    5: named=0 ids=1
+      DATA 1033: size=3073 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+    6: named=0 ids=1
+      DATA 1033: size=4015 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+    7: named=0 ids=1
+      DATA 1033: size=6273 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+    8: named=0 ids=1
+      DATA 1033: size=15968 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+    9: named=0 ids=1
+      DATA 1033: size=38198 codepage=0 preview=b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+  14: named=0 ids=1
+    1: named=0 ids=1
+      DATA 1033: size=132 codepage=0 preview=b'\x00\x00\x01\x00\t\x00\x10\x10\x00\x00\x01\x00 \x00M\x03'
+  16: named=0 ids=1
+    1: named=0 ids=1
+      DATA 1033: size=616 codepage=0 preview=b'h\x024\x00\x00\x00V\x00S\x00_\x00V\x00E\x00'
+  24: named=0 ids=1
+    1: named=0 ids=1
+      DATA 1033: size=1412 codepage=0 preview=b'<?xml version="1'

@@ -1,0 +1,47 @@
+[package]
+name = "value-lens"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight on-screen painting aid for observing value structure and simplifying shapes."
+publish = false
+
+[lib]
+name = "value_lens"
+path = "src/lib.rs"
+
+[features]
+default = ["proprietary-preview"]
+# Preview-only routes for PaintTool SAI 2 (.sai2), Photoshop (.psd) and
+# Photoshop Big (.psb). Turning this feature off removes the routes, their
+# tests and their entries in the drop hint from the build. The runtime-visible
+# constant mirroring this feature is `ENABLE_PROPRIETARY_PREVIEW` in
+# `src/io/decode.rs`.
+proprietary-preview = []
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp"] }
+rayon = "1.10"
+raw-window-handle = "0.6"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.52", features = ["Win32_Foundation", "Win32_System_Threading", "Win32_UI_HiDpi", "Win32_UI_WindowsAndMessaging"] }
+# Windows.Data.Pdf is part of Windows 10/11; it renders PDF pages without a
+# bundled PDF engine. The sources are vendored so the build remains offline.
+windows = { version = "0.58", features = ["Data_Pdf", "Foundation", "Security_Cryptography", "Storage", "Storage_Streams", "Win32_Foundation", "Win32_System_Com", "Win32_System_WinRT", "Win32_UI_Shell", "Win32_UI_Shell_Common"] }
+
+[patch.crates-io]
+windows = { path = "vendor/windows-0.58.0" }
+windows-core = { path = "vendor/windows-core-0.58.0" }
+windows-implement = { path = "vendor/windows-implement-0.58.0" }
+windows-interface = { path = "vendor/windows-interface-0.58.0" }
+windows-result = { path = "vendor/windows-result-0.2.0" }
+windows-strings = { path = "vendor/windows-strings-0.1.0" }
+syn = { path = "vendor/syn-2.0.119" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

@@ -1,0 +1,11 @@
+﻿Value Lens v1.4 Phase 5 rerun measurements (2026-12-25, Windows 11, i5-12500H, 16 GB, single 1920x1080 @150%)
+release: dist/ValueLens-v1.4.exe
+size: 4,800,512 bytes = 4.58 MiB
+sha256: D803AC06710E49518439F68C5D844AA4D35F96A4C046B52BE1F0031F29180656
+
+Empty startup (final v1.4, 15 threads, sampled after ~1.5 s idle trim, 1.2 s apart):
+  ws=4.54 MiB  private=100.95 MiB  (3 identical samples)
+  note: Windows SetProcessWorkingSetSize idle trim runs ~1.2 s after startup.
+
+Single main image (target/phase5-interactive/perf_01.png, 2048x2048, final v1.4):
+  ws=4.68 MiB  private=175.97 MiB  (4 identical samples after analysis and ~900 ms idle trim)
